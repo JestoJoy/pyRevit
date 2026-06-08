@@ -292,5 +292,19 @@
             "image": "https://github.com/Seed-43/Seed43/blob/main/Seed43.png",
             "dependencies": []
         }
+        {
+             "builtin": "False",
+             "type": "extension",
+             "rocket_mode_compatible": "True",
+             "name": "RevX",
+             "description": "Revit automation tools for Landscape workflows",
+             "author": "Jesto Joy",
+             "author_profile": "https://github.com/JestoJoy",
+             "url": "https://github.com/JestoJoy/RevX.extension",
+             "website": "https://github.com/JestoJoy/RevX.extension",
+             "image": "",
+             "dependencies": []
+         }
     ]
 }
+
