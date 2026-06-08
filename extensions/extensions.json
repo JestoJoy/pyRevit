@@ -300,8 +300,8 @@
              "description": "Revit automation tools for Landscape workflows",
              "author": "Jesto Joy",
              "author_profile": "https://github.com/JestoJoy",
-             "url": "https://github.com/JestoJoy/RevX.extension",
-             "website": "https://github.com/JestoJoy/RevX.extension",
+             "url": "https://github.com/JestoJoy/RevX",
+             "website": "https://github.com/JestoJoy/RevX",
              "image": "",
              "dependencies": []
          }
